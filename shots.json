@@ -1,0 +1,22 @@
+[
+    {
+        "name": "1-arena.png",
+        "query": "?shot=arena&seed=100770&step=17",
+        "shows": "Live duel mid-action: Sprint vs Taktik v2, playing 1 order 17, both bids revealed, seed and duel-log hash large"
+    },
+    {
+        "name": "2-replay.png",
+        "query": "?shot=replay&seed=100770&step=12",
+        "shows": "Replay stepped to playing 1 order 12 with the why-banner; seed and duel-log hash in very large type"
+    },
+    {
+        "name": "3-leaderboard.png",
+        "query": "?shot=leaderboard",
+        "shows": "Round-robin league of all six built-in bots: W/D/L, league points 3/1/0, average score"
+    },
+    {
+        "name": "4-compare.png",
+        "query": "?shot=compare",
+        "shows": "Taktik v1 vs Taktik v2 against the same three opponents on the same seeds, changed orders listed, developer strip with decideBid interface and export/import buttons"
+    }
+]
